@@ -1,0 +1,893 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gushwork Assignment - Premium HDPE Pipes | MeeraPipes</title>
+  <meta name="description" content="Premium HDPE Pipes & Coils for Modern Infrastructure - BIS & ISO Certified, 50+ Year Service Life. Leading manufacturer in India.">
+  <meta name="keywords" content="HDPE pipes, PE100, industrial pipes, water supply pipes, infrastructure, BIS certified">
+  <meta name="author" content="MeeraPipes">
+  
+  <!-- Open Graph / Social Media -->
+  <meta property="og:title" content="Premium HDPE Pipes & Coils | MeeraPipes">
+  <meta property="og:description" content="BIS & ISO Certified HDPE Pipes for Modern Infrastructure with 50+ Year Service Life">
+  <meta property="og:type" content="website">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- External CSS Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Skip to main content link for accessibility -->
+  <a href="#products" class="skip-link">Skip to main content</a>
+
+  <!-- ============================================
+       MAIN NAVIGATION BAR
+  ============================================ -->
+  <nav class="main-nav" id="mainNav">
+    <div class="container">
+      <a href="#" class="nav-logo">
+        <div class="nav-logo-icon">MP</div>
+        <span>MeeraPipes</span>
+      </a>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#products" class="active">Products</a>
+        <a href="#specs">Specifications</a>
+        <a href="#features">Features</a>
+        <a href="#process">Process</a>
+        <a href="#solutions">Solutions</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="nav-actions">
+        <button class="btn-outline">Get Quote</button>
+        <button class="btn-primary">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 14H4V8l8 5 8-5v10zm-8-7L4 6h16l-8 5z"/></svg>
+          Talk to Expert
+        </button>
+      </div>
+
+      <!-- Mobile menu button -->
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ============================================
+       STICKY HEADER (hidden initially, shown on scroll)
+  ============================================ -->
+  <header class="sticky-header" id="stickyHeader">
+    <div class="container">
+      <a href="#" class="nav-logo">
+        <div class="nav-logo-icon">MP</div>
+        <span>MeeraPipes</span>
+      </a>
+
+      <div class="nav-links">
+        <a href="#products">Products</a>
+        <a href="#specs">Specifications</a>
+        <a href="#features">Features</a>
+        <a href="#process">Process</a>
+        <a href="#solutions">Solutions</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="nav-actions">
+        <button class="btn-primary">
+          Talk to Expert
+        </button>
+      </div>
+
+      <button class="mobile-menu-btn" id="stickyMobileBtn" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============================================
+       HERO SECTION
+  ============================================ -->
+  <section class="hero-section" id="products">
+    <div class="container">
+      <div class="hero-content">
+        <!-- Left: Image Carousel with Zoom -->
+        <div class="carousel-wrapper" id="carouselWrapper">
+          <div class="carousel-main" id="carouselMain">
+            <!-- Main images -->
+            <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=800&h=800&fit=crop" alt="HDPE Pipe Product 1" class="carousel-image active" data-index="0">
+            <img src="https://images.unsplash.com/photo-1581091226033-d5c48150dbaa?w=800&h=800&fit=crop" alt="HDPE Pipe Product 2" class="carousel-image hidden" data-index="1">
+            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=800&h=800&fit=crop" alt="HDPE Pipe Product 3" class="carousel-image hidden" data-index="2">
+            <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=800&h=800&fit=crop" alt="HDPE Pipe Product 4" class="carousel-image hidden" data-index="3">
+            <img src="https://images.unsplash.com/photo-1590846083693-f23fdede3a7e?w=800&h=800&fit=crop" alt="HDPE Pipe Product 5" class="carousel-image hidden" data-index="4">
+
+            <!-- Zoom lens indicator -->
+            <div class="zoom-lens" id="zoomLens"></div>
+
+            <!-- Carousel Arrows -->
+            <button class="carousel-nav-arrow prev" id="carouselPrev" aria-label="Previous image">
+              <svg viewBox="0 0 24 24"><path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg>
+            </button>
+            <button class="carousel-nav-arrow next" id="carouselNext" aria-label="Next image">
+              <svg viewBox="0 0 24 24"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
+            </button>
+          </div>
+
+          <!-- Zoom Preview Panel -->
+          <div class="zoom-preview" id="zoomPreview">
+            <img src="" alt="Zoomed view" id="zoomImage">
+          </div>
+
+          <!-- Thumbnails -->
+          <div class="carousel-thumbs" id="carouselThumbs" role="tablist" aria-label="Product image thumbnails">
+            <div class="carousel-thumb active" data-index="0" role="tab" tabindex="0" aria-selected="true" aria-label="View product image 1 - HDPE pipe coils">
+              <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=150&h=150&fit=crop" alt="HDPE pipe coils stacked in warehouse">
+            </div>
+            <div class="carousel-thumb" data-index="1" role="tab" tabindex="0" aria-selected="false" aria-label="View product image 2 - Manufacturing facility">
+              <img src="https://images.unsplash.com/photo-1581091226033-d5c48150dbaa?w=150&h=150&fit=crop" alt="HDPE pipe manufacturing facility">
+            </div>
+            <div class="carousel-thumb" data-index="2" role="tab" tabindex="0" aria-selected="false" aria-label="View product image 3 - Pipe installation">
+              <img src="https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=150&h=150&fit=crop" alt="HDPE pipe installation process">
+            </div>
+            <div class="carousel-thumb" data-index="3" role="tab" tabindex="0" aria-selected="false" aria-label="View product image 4 - Industrial pipes">
+              <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=150&h=150&fit=crop" alt="Industrial HDPE pipes close-up">
+            </div>
+            <div class="carousel-thumb" data-index="4" role="tab" tabindex="0" aria-selected="false" aria-label="View product image 5 - Pipe fittings">
+              <img src="https://images.unsplash.com/photo-1590846083693-f23fdede3a7e?w=150&h=150&fit=crop" alt="HDPE pipe fittings and connections">
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Product Info -->
+        <div class="product-info">
+          <!-- Certification Badges -->
+          <div class="product-badges">
+            <span class="product-badge">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+              BIS Certified
+            </span>
+            <span class="product-badge">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+              ISO Certified
+            </span>
+            <span class="product-badge">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+              CE Certified
+            </span>
+          </div>
+
+          <!-- Title -->
+          <h1 class="product-title">Premium&nbsp;HDPE Pipes &amp; Coils&nbsp;for Modern Infrastructure</h1>
+
+          <!-- Feature Tags -->
+          <div class="product-features">
+            <span class="product-feature">
+              <span class="check-icon"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"/></svg></span>
+              Leak-Proof Fusion Joints
+            </span>
+            <span class="product-feature">
+              <span class="check-icon"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"/></svg></span>
+              Chemical Resistance
+            </span>
+            <span class="product-feature">
+              <span class="check-icon"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"/></svg></span>
+              50+ Year Service Life
+            </span>
+            <span class="product-feature">
+              <span class="check-icon"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"/></svg></span>
+              Flexible Installation
+            </span>
+          </div>
+
+          <!-- Price Box -->
+          <div class="price-section">
+            <div class="price-label">Price Range</div>
+            <div class="price-value">₹4,80,000 - 7,90,000</div>
+            <div class="price-meta">
+              <div class="price-meta-item">
+                <svg viewBox="0 0 24 24" fill="#1B5E20"><path d="M18 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-3 14H9v-2h6v2zm3-4H6V4h12v8z"/></svg>
+                Shipping: 6-12 days
+              </div>
+              <div class="price-meta-item">
+                <svg viewBox="0 0 24 24" fill="#1B5E20"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+                Returns: If returned within 7 days
+              </div>
+              <div class="price-meta-item">
+                <svg viewBox="0 0 24 24" fill="#1B5E20"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg>
+                Certifications: ISO Certified, BIS Certified
+              </div>
+            </div>
+          </div>
+
+          <!-- CTA Buttons -->
+          <div class="hero-cta-group">
+            <button class="btn-primary btn-large">
+              Get Instant Quote
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+            </button>
+            <button class="btn-secondary">Download Catalogue</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       TRUST BANNER
+  ============================================ -->
+  <section class="trust-banner">
+    <div class="container">
+      <p class="trust-title">Trusted by Hundreds of Companies Globally</p>
+      <div class="logo-marquee">
+        <div class="logo-marquee-item">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+          EuroFlex
+        </div>
+        <div class="logo-marquee-item">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/></svg>
+          TechCorp
+        </div>
+        <div class="logo-marquee-item">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><circle cx="12" cy="12" r="10"/></svg>
+          InfraBuild
+        </div>
+        <div class="logo-marquee-item">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          AquaFlow
+        </div>
+        <div class="logo-marquee-item">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 14H4V6h16v12z"/></svg>
+          PipeWorks
+        </div>
+        <div class="logo-marquee-item">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93z"/></svg>
+          GlobalPipe
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       TECHNICAL SPECIFICATIONS
+  ============================================ -->
+  <section class="specs-section" id="specs">
+    <div class="container">
+      <div class="specs-header">
+        <h2 class="section-title">Technical Specifications at a Glance</h2>
+        <p class="section-subtitle" style="margin: 0 auto;">Comprehensive specifications for our premium HDPE pipes and coils.</p>
+      </div>
+
+      <div class="specs-table-wrapper">
+        <table class="specs-table">
+          <thead>
+            <tr>
+              <th>Parameter</th>
+              <th>Specification</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Pipe Diameter Range</td><td>20mm to 1600mm (3/4" to 63")</td></tr>
+            <tr><td>Pressure Ratings</td><td>PN 2.5, PN 4, PN 6, PN 8, PN 10, PN 12, PN 16</td></tr>
+            <tr><td>Standard Dimension Ratio</td><td>SDR 33, SDR 26, SDR 21, SDR 17, SDR 13.6, SDR 11</td></tr>
+            <tr><td>Operating Temperature</td><td>-40°C to +80°C (-40°F to +176°F)</td></tr>
+            <tr><td>Service Life</td><td>50+ Years (at 20°C, PN 10)</td></tr>
+            <tr><td>Material Density</td><td>0.95 - 0.96 g/cm³</td></tr>
+            <tr><td>Certification Standards</td><td>IS 5984, ISO 4427, ASTM D3035</td></tr>
+            <tr><td>Joint Type</td><td>Butt Fusion, Electrofusion, Mechanical</td></tr>
+            <tr><td>Coil Lengths</td><td>Up to 500m (for smaller diameters)</td></tr>
+            <tr><td>Country of Origin</td><td>🇮🇳 India</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       FEATURES SECTION
+  ============================================ -->
+  <section class="features-section" id="features">
+    <div class="container">
+      <div class="features-header">
+        <h2 class="section-title">Why Choose Our HDPE Pipes?</h2>
+        <p class="section-subtitle" style="margin: 0 auto;">Engineered for superior performance, durability, and reliability.</p>
+      </div>
+
+      <div class="features-grid">
+        <!-- Feature 1 -->
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg>
+          </div>
+          <h3>Superior Chemical Resistance</h3>
+          <p>HDPE pipes resist a wide range of chemicals, acids, and alkalis. Unlike metal pipes, they won't corrode, rust, or scale, ensuring pure water quality and extended service life.</p>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H8c0-2.21 1.79-4 4-4s4 1.79 4 4c0 .88-.36 1.68-.93 2.25z"/></svg>
+          </div>
+          <h3>Exceptional Flexibility & Durability</h3>
+          <p>HDPE pipes offer remarkable flexibility that allows for easy installation in curved paths without fittings, reducing joints and potential leak points in your piping system.</p>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24"><path d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96z"/></svg>
+          </div>
+          <h3>Leak-Proof Fusion Welding</h3>
+          <p>Our fusion-welded joints create a monolithic, leak-proof pipeline system that's stronger than the pipe itself, eliminating joint failures and ensuring zero leakage.</p>
+        </div>
+
+        <!-- Feature 4 -->
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24"><path d="M11.8 10.9c-2.27-.59-3-1.2-3-2.15 0-1.09 1.01-1.85 2.7-1.85 1.78 0 2.44.85 2.5 2.1h2.21c-.07-1.72-1.12-3.3-3.21-3.81V3h-3v2.16c-1.94.42-3.5 1.68-3.5 3.61 0 2.31 1.91 3.46 4.7 4.13 2.5.6 3 1.48 3 2.41 0 .69-.49 1.79-2.7 1.79-2.06 0-2.87-.92-2.98-2.1h-2.2c.12 2.19 1.76 3.42 3.68 3.83V21h3v-2.15c1.95-.37 3.5-1.5 3.5-3.55 0-2.84-2.43-3.81-4.7-4.4z"/></svg>
+          </div>
+          <h3>Cost-Effective Long-Term Solution</h3>
+          <p>Lower installation costs, minimal maintenance, and a service life exceeding 50 years make HDPE pipes the most economical choice for modern infrastructure projects.</p>
+        </div>
+
+        <!-- Feature 5 -->
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 22c1.1 0 2-.9 2-2h-4c0 1.1.9 2 2 2zm6-6v-5c0-3.07-1.63-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v.68C7.64 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2zm-2 1H8v-6c0-2.48 1.51-4.5 4-4.5s4 2.02 4 4.5v6z"/></svg>
+          </div>
+          <h3>Environmentally Sustainable</h3>
+          <p>100% recyclable and produced with lower carbon emissions than traditional pipe materials. HDPE pipes support sustainable infrastructure and eco-friendly construction practices.</p>
+        </div>
+
+        <!-- Feature 6 -->
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24"><path d="M23 12l-2.44-2.79.34-3.69-3.61-.82-1.89-3.2L12 2.96 8.6 1.5 6.71 4.69 3.1 5.5l.34 3.7L1 12l2.44 2.79-.34 3.7 3.61.82 1.89 3.2L12 21.04l3.4 1.46 1.89-3.2 3.61-.82-.34-3.69L23 12zm-12.91 4.72l-3.8-3.8 1.48-1.48 2.32 2.33 5.85-5.87 1.48 1.48-7.33 7.34z"/></svg>
+          </div>
+          <h3>Certified Quality Assurance</h3>
+          <p>All products undergo rigorous testing and are certified to international standards including IS 5984, ISO 4427, and ASTM D3035 for guaranteed quality and reliability.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       FAQ SECTION
+  ============================================ -->
+  <section class="faq-section" id="faq">
+    <div class="container">
+      <div class="faq-header">
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <p class="section-subtitle" style="margin: 0 auto;">Find answers to common questions about our HDPE piping solutions.</p>
+      </div>
+
+      <div class="faq-list" role="list" aria-label="Frequently asked questions">
+        <div class="faq-item" role="listitem">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-1" id="faq-question-1">
+            What is the purpose of a laser cutter for sheet metal?
+            <span class="faq-icon">
+              <svg viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+            </span>
+          </button>
+          <div class="faq-answer" id="faq-answer-1" role="region" aria-labelledby="faq-question-1">
+            <div class="faq-answer-inner">
+              It is designed to cut various types of sheet metal with precision, allowing for intricate designs and shapes that are essential in manufacturing processes.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item" role="listitem">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-2" id="faq-question-2">
+            What are the benefits of using aluminum tubing in manufacturing?
+            <span class="faq-icon">
+              <svg viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+            </span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Aluminum tubing offers lightweight construction, excellent corrosion resistance, superior strength-to-weight ratio, and cost-effectiveness compared to other materials. It's ideal for precision applications and extended service life.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            How is aluminum tubing produced?
+            <span class="faq-icon">
+              <svg viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+            </span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Our aluminum tubing is manufactured using advanced extrusion technology combined with precision machining and quality control processes to ensure dimensional accuracy and material consistency in every piece.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            What are the common applications of aluminum tubing?
+            <span class="faq-icon">
+              <svg viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+            </span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Aluminum tubing is widely used in aerospace, automotive, construction, furniture manufacturing, hydraulic systems, and structural frameworks where lightweight strength and durability are essential requirements.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Can aluminum tubing be customized?
+            <span class="faq-icon">
+              <svg viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+            </span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Yes, we offer extensive customization options including custom diameters, wall thicknesses, lengths, surface finishes, and special alloy compositions to meet your specific project requirements.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       CATALOGUE CTA
+  ============================================ -->
+  <section class="catalogue-cta">
+    <div class="container">
+      <div class="catalogue-content">
+        <div class="catalogue-text">
+          <h3>Want us to email the entire catalogue?</h3>
+          <p>Enter your email and an expert will share the catalogue with you.</p>
+        </div>
+        <form class="catalogue-form" onsubmit="event.preventDefault(); alert('Thank you! We will send the catalogue shortly.');">
+          <input type="email" placeholder="Enter your email address" required>
+          <button type="submit" class="btn-white">Send Catalogue</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       VERSATILE APPLICATIONS (Carousel)
+  ============================================ -->
+  <section class="versatile-section">
+    <div class="container">
+      <div class="versatile-header">
+        <h2 class="section-title">Versatile Applications</h2>
+        <p class="section-subtitle">From technical textiles to packaging materials, our precision-engineered machinery delivers superior performance across diverse applications.</p>
+      </div>
+
+      <div class="versatile-carousel-wrapper">
+        <div class="versatile-carousel" id="versatileCarousel">
+          <div class="versatile-card">
+            <div class="versatile-card-image">
+              <img src="https://images.unsplash.com/photo-1565793298595-6a879b1d9492?w=600&h=400&fit=crop" alt="Water Supply Systems">
+            </div>
+            <div class="versatile-card-body">
+              <h3>Water Supply Systems</h3>
+              <p>High-performance piping solutions for municipal and residential water distribution networks with zero contamination.</p>
+            </div>
+          </div>
+
+          <div class="versatile-card">
+            <div class="versatile-card-image">
+              <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=600&h=400&fit=crop" alt="Industrial Processing">
+            </div>
+            <div class="versatile-card-body">
+              <h3>Industrial Processing</h3>
+              <p>Heavy-duty piping for chemical plants, mining operations, and industrial waste management systems.</p>
+            </div>
+          </div>
+
+          <div class="versatile-card">
+            <div class="versatile-card-image">
+              <img src="https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=600&h=400&fit=crop" alt="Gas Distribution">
+            </div>
+            <div class="versatile-card-body">
+              <h3>Gas Distribution</h3>
+              <p>Certified HDPE piping for natural gas and LPG distribution with fusion-welded leak-proof connections.</p>
+            </div>
+          </div>
+
+          <div class="versatile-card">
+            <div class="versatile-card-image">
+              <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=600&h=400&fit=crop" alt="Agricultural Irrigation">
+            </div>
+            <div class="versatile-card-body">
+              <h3>Agricultural Irrigation</h3>
+              <p>Flexible and UV-resistant piping perfect for modern irrigation systems and agricultural water management.</p>
+            </div>
+          </div>
+
+          <div class="versatile-card">
+            <div class="versatile-card-image">
+              <img src="https://images.unsplash.com/photo-1590846083693-f23fdede3a7e?w=600&h=400&fit=crop" alt="Sewage & Drainage">
+            </div>
+            <div class="versatile-card-body">
+              <h3>Sewage & Drainage</h3>
+              <p>Corrosion-free piping systems for sewerage and drainage applications with superior abrasion resistance.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-controls">
+          <button class="carousel-control-btn" id="versatilePrev" aria-label="Previous">
+            <svg viewBox="0 0 24 24"><path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg>
+          </button>
+          <button class="carousel-control-btn" id="versatileNext" aria-label="Next">
+            <svg viewBox="0 0 24 24"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       MANUFACTURING PROCESS
+  ============================================ -->
+  <section class="process-section" id="process">
+    <div class="container">
+      <div class="process-header">
+        <h2 class="section-title">Our Manufacturing Process</h2>
+        <p class="section-subtitle" style="margin: 0 auto;">Our state-of-the-art extrusion technology ensures consistent quality, optimal material properties, and dimensional accuracy in every pipe we manufacture.</p>
+      </div>
+
+      <div class="process-content">
+        <div class="process-steps">
+          <div class="process-step active" data-step="0">
+            <div class="process-step-number">1</div>
+            <div class="process-step-content">
+              <h4>High-Grade Raw Material Selection</h4>
+              <p>Premium PE100 grade HDPE resin sourced from certified suppliers.</p>
+              <div class="step-tags">
+                <span class="step-tag">PE100 Grade</span>
+                <span class="step-tag">Certified Quality</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="process-step" data-step="1">
+            <div class="process-step-number">2</div>
+            <div class="process-step-content">
+              <h4>Advanced Extrusion Process</h4>
+              <p>Continuous extrusion under controlled temperature and pressure conditions.</p>
+              <div class="step-tags">
+                <span class="step-tag">Precision Control</span>
+                <span class="step-tag">Automated</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="process-step" data-step="2">
+            <div class="process-step-number">3</div>
+            <div class="process-step-content">
+              <h4>Precision Cooling & Sizing</h4>
+              <p>Water baths and vacuum sizing for optimal dimensional accuracy.</p>
+              <div class="step-tags">
+                <span class="step-tag">Vacuum Sizing</span>
+                <span class="step-tag">Water Cooling</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="process-step" data-step="3">
+            <div class="process-step-number">4</div>
+            <div class="process-step-content">
+              <h4>Quality Control & Testing</h4>
+              <p>Rigorous testing for pressure, dimensions, and material properties.</p>
+              <div class="step-tags">
+                <span class="step-tag">ISO Testing</span>
+                <span class="step-tag">100% QC</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="process-image">
+          <img src="https://images.unsplash.com/photo-1581091226033-d5c48150dbaa?w=800&h=600&fit=crop" alt="Manufacturing Process" id="processImage">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       TESTIMONIALS
+  ============================================ -->
+  <section class="testimonials-section" id="testimonials">
+    <div class="container">
+      <div class="testimonials-header">
+        <h2 class="section-title">Exceptional Quality and Reliability</h2>
+        <p class="section-subtitle" style="margin: 0 auto;">See what our clients say about our HDPE piping solutions.</p>
+      </div>
+
+      <div class="testimonials-carousel" id="testimonialsCarousel">
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <h4>Outstanding Chemical Resistance</h4>
+          <p>"The HDPE pipes from this company have exceeded our expectations in terms of durability and performance. We've used them in our municipal water supply project and haven't had a single failure in over 5 years."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">SJ</div>
+            <div class="testimonial-author-info">
+              <h5>Sarah Johnson</h5>
+              <span>Chemical Engineer, Industrial Corp</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <h4>Cost-Effective Mining Solution</h4>
+          <p>"The abrasion resistance of these pipes is remarkable. In our mining operations, we've seen significantly reduced maintenance costs compared to traditional piping materials."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">MC</div>
+            <div class="testimonial-author-info">
+              <h5>Mike Chen</h5>
+              <span>Operations Manager, Mining Co.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <h4>Perfect for Agricultural Use</h4>
+          <p>"Our irrigation system using these HDPE pipes has been running flawlessly for 3 seasons. The flexibility and UV resistance make them ideal for outdoor agricultural applications."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">MR</div>
+            <div class="testimonial-author-info">
+              <h5>Maria Rodriguez</h5>
+              <span>Farm Manager, Green Valley Farms</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <h4>Reliable Infrastructure Partner</h4>
+          <p>"The durability and performance of these HDPE pipes has significantly improved our marine product quality. Excellent support for specialized applications and great customer service."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">RK</div>
+            <div class="testimonial-author-info">
+              <h5>Rajesh Kumar</h5>
+              <span>Project Director, InfraBuilders Ltd.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="carousel-controls">
+        <button class="carousel-control-btn" id="testimonialPrev" aria-label="Previous testimonial">
+          <svg viewBox="0 0 24 24"><path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg>
+        </button>
+        <button class="carousel-control-btn" id="testimonialNext" aria-label="Next testimonial">
+          <svg viewBox="0 0 24 24"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       SOLUTIONS SECTION
+  ============================================ -->
+  <section class="solutions-section" id="solutions">
+    <div class="container">
+      <div class="solutions-header">
+        <h2 class="section-title">Complete Piping Solutions</h2>
+        <p class="section-subtitle" style="margin: 0 auto;">Comprehensive range of products and services for all your infrastructure needs.</p>
+      </div>
+
+      <div class="solutions-grid">
+        <div class="solution-card">
+          <div class="solution-card-image">
+            <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=600&h=400&fit=crop" alt="HDPE Fittings">
+          </div>
+          <div class="solution-card-body">
+            <h3>HDPE Fittings & Accessories</h3>
+            <p>Complete range of electrofusion and butt fusion fittings, including elbows, tees, reducers, and couplers for seamless pipe connections.</p>
+            <a href="#" class="solution-link">
+              Learn More
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="solution-card">
+          <div class="solution-card-image">
+            <img src="https://images.unsplash.com/photo-1581091226033-d5c48150dbaa?w=600&h=400&fit=crop" alt="Installation Services">
+          </div>
+          <div class="solution-card-body">
+            <h3>Professional Installation Services</h3>
+            <p>Expert installation and fusion welding services ensuring optimal system performance, compliance with standards, and long-term reliability.</p>
+            <a href="#" class="solution-link">
+              Learn More
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="solution-card">
+          <div class="solution-card-image">
+            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=600&h=400&fit=crop" alt="PE-RT Heating Pipes">
+          </div>
+          <div class="solution-card-body">
+            <h3>PE-RT Heating Pipes</h3>
+            <p>Polyethylene of Raised Temperature resistance pipes ideal for underfloor heating, radiator connections, and hot water applications.</p>
+            <a href="#" class="solution-link">
+              Learn More
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="solution-card cta-card">
+          <h3>Didn't find what you're looking for?</h3>
+          <p>Talk to our experts for custom solutions and tailored guidance.</p>
+          <button class="btn-white" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+            📞 Talk to an Expert
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       RESOURCES / DOWNLOADS SECTION
+  ============================================ -->
+  <section class="resources-section" id="resources">
+    <div class="container">
+      <div class="resources-header">
+        <h2 class="section-title">Resources & Downloads</h2>
+        <p class="section-subtitle" style="margin: 0 auto;">Get all the technical documentation and resources you need to make informed decisions.</p>
+      </div>
+
+      <div class="resources-grid">
+        <div class="resource-card">
+          <div class="resource-info">
+            <h4>HDPE Pipe Installation Manual</h4>
+            <span>PDF Document</span>
+          </div>
+          <div class="resource-download">
+            <svg viewBox="0 0 24 24"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+          </div>
+        </div>
+
+        <div class="resource-card">
+          <div class="resource-info">
+            <h4>Maintenance & Inspection Handbook</h4>
+            <span>PDF Document</span>
+          </div>
+          <div class="resource-download">
+            <svg viewBox="0 0 24 24"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+          </div>
+        </div>
+
+        <div class="resource-card">
+          <div class="resource-info">
+            <h4>Engineering Specifications Sheet</h4>
+            <span>PDF Document</span>
+          </div>
+          <div class="resource-download">
+            <svg viewBox="0 0 24 24"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       CONTACT / CTA SECTION
+  ============================================ -->
+  <section class="contact-section" id="contact">
+    <div class="container">
+      <h2>Get a Personalized Quote</h2>
+      <p>Get a personalized consultation and quote for piping solutions tailored to your specific production requirements.</p>
+
+      <form class="contact-form" onsubmit="event.preventDefault(); alert('Thank you! Our team will contact you shortly.');">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <input type="tel" placeholder="Phone Number">
+        <textarea placeholder="Tell us about your project requirements..." rows="4"></textarea>
+        <button type="submit" class="btn-white">Submit Inquiry</button>
+      </form>
+
+      <p style="margin-top: 16px; font-size: 0.85rem;">For immediate assistance: <strong style="color: white;">+91-XXX-XXX-XXXX</strong></p>
+    </div>
+  </section>
+
+  <!-- ============================================
+       FOOTER
+  ============================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="nav-logo">
+            <div class="nav-logo-icon">MP</div>
+            <span>MeeraPipes</span>
+          </a>
+          <p>Leading manufacturer of premium HDPE pipes and coils for modern infrastructure. ISO & BIS certified quality you can trust.</p>
+        </div>
+
+        <div class="footer-column">
+          <h4>Products</h4>
+          <a href="#">HDPE Pipes</a>
+          <a href="#">PE-RT Pipes</a>
+          <a href="#">Fittings</a>
+          <a href="#">Accessories</a>
+        </div>
+
+        <div class="footer-column">
+          <h4>Company</h4>
+          <a href="#">About Us</a>
+          <a href="#">Careers</a>
+          <a href="#">Partners</a>
+          <a href="#">News</a>
+        </div>
+
+        <div class="footer-column">
+          <h4>Support</h4>
+          <a href="#">Contact</a>
+          <a href="#">Documentation</a>
+          <a href="#">Installation Guide</a>
+          <a href="#">FAQ</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2025 MeeraPipes. All rights reserved.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Twitter">
+            <svg viewBox="0 0 24 24"><path d="M22.46 6c-.85.38-1.78.64-2.73.76 1-.6 1.76-1.54 2.12-2.67-.93.55-1.96.95-3.06 1.17-.88-.94-2.13-1.53-3.51-1.53-2.66 0-4.81 2.16-4.81 4.81 0 .38.04.75.13 1.1-4-.2-7.58-2.11-9.96-5.02-.42.72-.66 1.56-.66 2.46 0 1.68.85 3.16 2.14 4.02-.79-.02-1.53-.24-2.18-.6v.06c0 2.35 1.67 4.31 3.88 4.76-.4.1-.83.16-1.27.16-.31 0-.62-.03-.92-.08.63 1.96 2.45 3.39 4.61 3.43-1.69 1.32-3.83 2.1-6.15 2.1-.4 0-.8-.02-1.19-.07 2.19 1.4 4.78 2.22 7.57 2.22 9.07 0 14.02-7.52 14.02-14.02 0-.21 0-.42-.01-.63.96-.69 1.79-1.56 2.45-2.55z"/></svg>
+          </a>
+          <a href="#" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43c-1.14 0-2.07-.93-2.07-2.07 0-1.15.93-2.08 2.07-2.08 1.15 0 2.08.93 2.08 2.08 0 1.14-.93 2.07-2.08 2.07zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg>
+          </a>
+          <a href="#" aria-label="Facebook">
+            <svg viewBox="0 0 24 24"><path d="M24 12.07C24 5.41 18.63 0 12 0S0 5.41 0 12.07c0 6.02 4.39 11.01 10.13 11.93v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.95.93-1.95 1.89v2.26h3.33l-.53 3.49h-2.8v8.44C19.61 23.08 24 18.09 24 12.07z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- External JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
